@@ -28,7 +28,7 @@
 		"!dist/**/*.spec.*"
 	],
 	"devDependencies": {
-		"@tabler/icons": "^3.22.0",
+		"@tabler/icons": "^3.35.0",
 		"@steeze-ui/icons": "workspace:^",
 		"@steeze-ui/svelte-icon": "workspace:^",
 		"@sveltejs/adapter-auto": "^3.3.1",
